@@ -56,6 +56,12 @@ def package(tweak, cc, output):
         (f"{CCB}/glyph@3x.png", 0o644, (ROOT / "CC/Resources/glyph@3x.png").read_bytes()),
         (f"{CCB}/icon@2x.png", 0o644, (ROOT / "CC/Resources/icon@2x.png").read_bytes()),
         (f"{CCB}/icon@3x.png", 0o644, (ROOT / "CC/Resources/icon@3x.png").read_bytes()),
+        (f"{CCB}/Icon@2x.png", 0o644, (ROOT / "CC/Resources/Icon@2x.png").read_bytes()),
+        (f"{CCB}/Icon@3x.png", 0o644, (ROOT / "CC/Resources/Icon@3x.png").read_bytes()),
+        (f"{CCB}/AppIcon@2x.png", 0o644, (ROOT / "CC/Resources/AppIcon@2x.png").read_bytes()),
+        (f"{CCB}/AppIcon@3x.png", 0o644, (ROOT / "CC/Resources/AppIcon@3x.png").read_bytes()),
+        (f"{CCB}/icon.png", 0o644, (ROOT / "CC/Resources/icon.png").read_bytes()),
+        (f"{CCB}/Icon.png", 0o644, (ROOT / "CC/Resources/Icon.png").read_bytes()),
     ])
     deb = b"!<arch>\n" + ar_member("debian-binary", b"2.0\n")
     deb += ar_member("control.tar.gz", archive(scripts))
