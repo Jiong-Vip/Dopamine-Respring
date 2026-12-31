@@ -1,0 +1,6 @@
+#!/bin/sh
+mkdir -p /var/mobile/Library/Respring
+echo "installed $(date)" >> /var/mobile/Library/Respring/install.marker
+chown -R mobile:mobile /var/mobile/Library/Respring 2>/dev/null || true
+chmod 700 /var/mobile/Library/Respring
+exit 0
