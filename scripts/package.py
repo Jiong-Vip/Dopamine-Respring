@@ -52,6 +52,10 @@ def package(tweak, cc, output):
         (f"{LIB}/Respring.plist", 0o644, (ROOT / "Tweak/Respring.plist").read_bytes()),
         (f"{CCB}/RespringCC", 0o755, cc.read_bytes()),
         (f"{CCB}/Info.plist", 0o644, info),
+        (f"{CCB}/glyph@2x.png", 0o644, (ROOT / "CC/Resources/glyph@2x.png").read_bytes()),
+        (f"{CCB}/glyph@3x.png", 0o644, (ROOT / "CC/Resources/glyph@3x.png").read_bytes()),
+        (f"{CCB}/icon@2x.png", 0o644, (ROOT / "CC/Resources/icon@2x.png").read_bytes()),
+        (f"{CCB}/icon@3x.png", 0o644, (ROOT / "CC/Resources/icon@3x.png").read_bytes()),
     ])
     deb = b"!<arch>\n" + ar_member("debian-binary", b"2.0\n")
     deb += ar_member("control.tar.gz", archive(scripts))
