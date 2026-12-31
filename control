@@ -1,6 +1,6 @@
 Package: com.jiong.respring.tweak
 Name: 注销
-Version: 0.1.1
+Version: 0.1.2
 Architecture: iphoneos-arm64
 Section: Tweaks
 Priority: optional
