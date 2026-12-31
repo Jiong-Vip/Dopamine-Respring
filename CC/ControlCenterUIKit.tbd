@@ -1,0 +1,8 @@
+--- !tapi-tbd
+tbd-version:     4
+targets:         [ arm64-ios, arm64e-ios ]
+install-name:    '/System/Library/PrivateFrameworks/ControlCenterUIKit.framework/ControlCenterUIKit'
+exports:
+  - targets:         [ arm64-ios, arm64e-ios ]
+    symbols:         [ _OBJC_CLASS_$_CCUIToggleModule, _OBJC_METACLASS_$_CCUIToggleModule ]
+...
