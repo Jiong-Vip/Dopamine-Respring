@@ -27,6 +27,14 @@
 	<string>注销</string>
 	<key>CFBundleExecutable</key>
 	<string>RespringCC</string>
+	<key>CFBundleIconFiles</key>
+	<array>
+		<string>icon</string>
+		<string>Icon</string>
+		<string>AppIcon</string>
+	</array>
+	<key>CFBundleIconName</key>
+	<string>AppIcon</string>
 	<key>CFBundleIcons</key>
 	<dict>
 		<key>CFBundlePrimaryIcon</key>
@@ -34,7 +42,11 @@
 			<key>CFBundleIconFiles</key>
 			<array>
 				<string>icon</string>
+				<string>Icon</string>
+				<string>AppIcon</string>
 			</array>
+			<key>CFBundleIconName</key>
+			<string>AppIcon</string>
 			<key>UIPrerenderedIcon</key>
 			<true/>
 		</dict>
@@ -48,13 +60,13 @@
 	<key>CFBundlePackageType</key>
 	<string>BNDL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>0.1.1</string>
+	<string>0.1.2</string>
 	<key>CFBundleSupportedPlatforms</key>
 	<array>
 		<string>iPhoneOS</string>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>0.1.1</string>
+	<string>0.1.2</string>
 	<key>MinimumOSVersion</key>
 	<string>14.0</string>
 	<key>NSPrincipalClass</key>
