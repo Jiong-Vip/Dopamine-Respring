@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+
+case "${1:-}" in
+    remove|purge)
+        rm -rf /var/mobile/Library/Respring
+        ;;
+    upgrade)
+        # Preserve history and diagnostics during upgrades.
+        ;;
+esac
+
+exit 0
