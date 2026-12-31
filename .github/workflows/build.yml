@@ -1,0 +1,34 @@
+name: Build Respring
+on:
+  push:
+    paths-ignore:
+      - '**.md'
+      - 'LICENSE'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install ldid (prebuilt)
+        run: |
+          mkdir -p tools
+          curl -fsSL -o tools/ldid \
+            https://github.com/ProcursusTeam/ldid/releases/download/v2.1.5-procursus8/ldid_macosx_arm64
+          chmod +x tools/ldid
+          echo "$PWD/tools" >> "$GITHUB_PATH"
+      - name: Build rootless package
+        run: bash scripts/build.sh
+      - name: Upload deb
+        uses: actions/upload-artifact@v4
+        with:
+          name: Respring-iphoneos-arm64
+          path: dist/*.deb
+          if-no-files-found: error
