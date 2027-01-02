@@ -52,6 +52,8 @@ def package(tweak, cc, output):
         (f"{LIB}/Respring.plist", 0o644, (ROOT / "Tweak/Respring.plist").read_bytes()),
         (f"{CCB}/RespringCC", 0o755, cc.read_bytes()),
         (f"{CCB}/Info.plist", 0o644, info),
+        (f"{CCB}/SettingsIcon@2x.png", 0o644, (ROOT / "CC/Resources/SettingsIcon@2x.png").read_bytes()),
+        (f"{CCB}/SettingsIcon@3x.png", 0o644, (ROOT / "CC/Resources/SettingsIcon@3x.png").read_bytes()),
         (f"{CCB}/glyph@2x.png", 0o644, (ROOT / "CC/Resources/glyph@2x.png").read_bytes()),
         (f"{CCB}/glyph@3x.png", 0o644, (ROOT / "CC/Resources/glyph@3x.png").read_bytes()),
         (f"{CCB}/icon@2x.png", 0o644, (ROOT / "CC/Resources/icon@2x.png").read_bytes()),
